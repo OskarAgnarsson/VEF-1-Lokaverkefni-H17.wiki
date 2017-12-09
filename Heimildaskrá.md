@@ -8,7 +8,7 @@ Myndir:
 
 http://i.imgur.com/amfyMGH.jpg
 
-https://www.eslgaming.com/news/esl-one-cologne-2015-worlds-biggest-and-most-watched-counter-strike-global-offensive-event-date-2256
+https://farm1.staticflickr.com/725/20842083876_01b75761e2.jpg
 
 https://www.esportsonly.com/assets/Uploads/Articles/envy-us-dh.png
 
