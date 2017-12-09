@@ -1,4 +1,5 @@
 Upplýsingar:
+
 http://blog.counter-strike.net/index.php/about/
 
 http://counterstrike.wikia.com/wiki/Money
