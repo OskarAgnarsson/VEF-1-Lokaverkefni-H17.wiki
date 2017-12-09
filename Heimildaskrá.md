@@ -4,6 +4,7 @@ http://blog.counter-strike.net/index.php/about/
 http://counterstrike.wikia.com/wiki/Money
 
 Myndir:
+
 http://i.imgur.com/amfyMGH.jpg
 
 https://www.eslgaming.com/news/esl-one-cologne-2015-worlds-biggest-and-most-watched-counter-strike-global-offensive-event-date-2256
